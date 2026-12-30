@@ -12,10 +12,12 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+import os
 
-MODEL_PATH = "/content/drive/MyDrive/Satellite_Image_Classification/satellite_cnn_model.keras"
-CLASS_PATH = "/content/drive/MyDrive/Satellite_Image_Classification/class_names.json"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+MODEL_PATH = os.path.join(BASE_DIR, "satellite_cnn_model.keras")
+CLASS_PATH = os.path.join(BASE_DIR, "class_names.json")
 # ---------- CUSTOM DESIGN ----------
 st.markdown("""
 <style>
